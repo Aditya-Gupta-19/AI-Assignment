@@ -1,0 +1,7 @@
+{
+  "items": [
+    {"student_id":"S01","score":0},
+    {"student_id":"S02","score":75},
+    {"student_id":"S03","score":100}
+  ]
+}
